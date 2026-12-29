@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "title": "月下怀人",
+    "poemTitle": "水调歌头·明月几时有",
+    "author": "北宋　苏轼",
+    "poem": [
+      "丙辰中秋，欢饮达旦，大醉，作此篇，兼怀子由。",
+      "明月几时有？把酒问青天。",
+      "不知天上宫阙，今夕是何年。",
+      "我欲乘风归去，又恐琼楼玉宇，高处不胜寒。",
+      "起舞弄清影，何似在人间。",
+      "转朱阁，低绮户，照无眠。",
+      "不应有恨，何事长向别时圆？",
+      "人有悲欢离合，月有阴晴圆缺，此事古难全。",
+      "但愿人长久，千里共婵娟。"
+    ],
+    "phaseReference": "phases/01.png",
+    "phase": "近满月",
+    "angleDegrees": 20,
+    "accent": "#E9B95F",
+    "cloud": "1.bin",
+    "sourceImage": "scenes/01.png"
+  },
+  {
+    "id": 2,
+    "title": "乘风山河",
+    "poemTitle": "太常引·建康中秋夜为吕叔潜赋",
+    "author": "南宋　辛弃疾",
+    "poem": [
+      "一轮秋影转金波，飞镜又重磨。",
+      "把酒问姮娥：被白发、欺人奈何？",
+      "乘风好去，长空万里，直下看山河。",
+      "斫去桂婆娑，人道是、清光更多。"
+    ],
+    "phaseReference": "phases/02.png",
+    "phase": "近满月",
+    "angleDegrees": 340,
+    "accent": "#608BD9",
+    "cloud": "2.bin",
+    "sourceImage": "scenes/02.png"
+  },
+  {
+    "id": 3,
+    "title": "月随江流",
+    "poemTitle": "峨眉山月歌",
+    "author": "唐　李白",
+    "poem": [
+      "峨眉山月半轮秋，",
+      "影入平羌江水流。",
+      "夜发清溪向三峡，",
+      "思君不见下渝州。"
+    ],
+    "phaseReference": "phases/03.png",
+    "phase": "上弦月",
+    "angleDegrees": 90,
+    "accent": "#52BFB3",
+    "cloud": "3.bin",
+    "sourceImage": "scenes/03.png"
+  },
+  {
+    "id": 4,
+    "title": "万里孤关",
+    "poemTitle": "出塞二首·其一",
+    "author": "唐　王昌龄",
+    "poem": [
+      "秦时明月汉时关，",
+      "万里长征人未还。",
+      "但使龙城飞将在，",
+      "不教胡马度阴山。"
+    ],
+    "phaseReference": "phases/04.png",
+    "phase": "下弦月",
+    "angleDegrees": 270,
+    "accent": "#CA6045",
+    "cloud": "4.bin",
+    "sourceImage": "scenes/04.png"
+  },
+  {
+    "id": 5,
+    "title": "露凝暮江",
+    "poemTitle": "暮江吟",
+    "author": "唐　白居易",
+    "poem": [
+      "一道残阳铺水中，",
+      "半江瑟瑟半江红。",
+      "可怜九月初三夜，",
+      "露似真珠月似弓。"
+    ],
+    "phaseReference": "phases/05.png",
+    "phase": "蛾眉月",
+    "angleDegrees": 135,
+    "accent": "#EA8885",
+    "cloud": "5.bin",
+    "sourceImage": "scenes/05.png"
+  },
+  {
+    "id": 6,
+    "title": "深院锁秋",
+    "poemTitle": "相见欢·无言独上西楼",
+    "author": "南唐　李煜",
+    "poem": [
+      "无言独上西楼，月如钩。",
+      "寂寞梧桐深院锁清秋。",
+      "剪不断，理还乱，是离愁。",
+      "别是一般滋味在心头。"
+    ],
+    "phaseReference": "phases/06.png",
+    "phase": "残月",
+    "angleDegrees": 225,
+    "accent": "#AA8BCB",
+    "cloud": "6.bin",
+    "sourceImage": "scenes/06.png"
+  },
+  {
+    "id": 7,
+    "title": "雪夜惊雁",
+    "poemTitle": "和张仆射塞下曲·其三",
+    "author": "唐　卢纶",
+    "poem": [
+      "月黑雁飞高，",
+      "单于夜遁逃。",
+      "欲将轻骑逐，",
+      "大雪满弓刀。"
+    ],
+    "phaseReference": "phases/07.png",
+    "phase": "暗月",
+    "angleDegrees": 180,
+    "accent": "#89C9EA",
+    "cloud": "7.bin",
+    "sourceImage": "scenes/07.png"
+  }
+]
